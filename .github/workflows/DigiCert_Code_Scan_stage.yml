@@ -31,7 +31,7 @@ on:
 jobs:
   analyze:
     name: DigiCert Code Monitoring
-    runs-on: ubuntu-latest
+    runs-on: digicert-large
     permissions:
       contents: read
       actions: read
